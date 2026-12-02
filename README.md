@@ -2,17 +2,6 @@
 
 Most of my work is deciding where a rule belongs: in the UI, in the service, or in the database. I like systems that are easy to change six months later, and I write tests for the parts that would be expensive to get wrong.
 
-## Selected work
-
-- **Ledgerline**: a digital banking app built end to end with a Next.js client, nine Spring Boot services, a Python AI assistant and a Postgres ledger that enforces double-entry rules. [Code](https://github.com/Dan1el71/ledgerline)
-- Some of my work is private. I can walk through the architecture and the decisions behind it in an interview.
-
-## How I work
-
-- I keep domain rules close to the data and make the API contract explicit.
-- I test the ledger with Testcontainers and run CI on every push.
-- I write down the trade-offs, including the parts that are not finished.
-
 ## Stack
 
 <h3 align="center">Frontend</h3>
