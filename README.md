@@ -35,10 +35,6 @@
   <img alt="Testcontainers" src="https://img.shields.io/badge/Testcontainers-1D63A8?style=flat-square&amp;logo=testcontainers&amp;logoColor=white">
 </p>
 
-## Proof
-
-19 pull requests across 8 repositories, 16 merged, including auth guards, API endpoints, database migrations and caching. [See the merged PRs](https://github.com/search?q=author%3ADan1el71+type%3Apr+is%3Amerged&type=pullrequests)
-
 ## Contact
 
 [Email](mailto:ddrmhk1@gmail.com) · [GitHub](https://github.com/Dan1el71)
