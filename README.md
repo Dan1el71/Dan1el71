@@ -1,6 +1,4 @@
-**Full-stack developer in Colombia.** I build web products end to end: React and Next.js on the front, Java and Spring on the back, Postgres underneath.
-
-Most of my work is deciding where a rule belongs: in the UI, in the service, or in the database. I like systems that are easy to change six months later, and I write tests for the parts that would be expensive to get wrong.
+**Full-stack developer in Colombia.** I build web products end to end.
 
 ## Stack
 
