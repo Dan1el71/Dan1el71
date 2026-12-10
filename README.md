@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-    <img src="https://github-readme-streak-stats.herokuapp.com?user=Dan1el71&theme=material-palenight&hide_border=true&background=FFFFFF00">
+    <img src="https://github-readme-streak-stats.herokuapp.com?user=Dan1el71&theme=material-palenight&hide_border=true&background=FFFFFF00&timezone=America%2FBogota&starting_year=2020">
 </p>
 
 <h2 align="center">🌱 My Skills</h2>
